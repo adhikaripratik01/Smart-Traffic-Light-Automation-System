@@ -28,9 +28,6 @@ WebServer server(80);
 #define WEST_YELLOW   22
 #define WEST_GREEN    23
 
-//===
-
-
 // Setup all LED pins
 void setupTrafficPins() {
 

@@ -23,9 +23,9 @@ The system detects vehicles from 4 roads, calculates traffic density + waiting t
 
 ## Hardware Required
 
-- ESP32
-- 12 LEDs
-- Resistors
-- Breadboard
+- ESP32-WROOM
+- ESP32 30-Pin Adapter (MRD068A)
+- 12 LEDs (Red, Yellow, Green)
 - Jumper wires
+- Power Supply (5V adapter)
 - Laptop/PC

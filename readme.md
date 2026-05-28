@@ -1,4 +1,4 @@
-# Smart AI Traffic Control System
+# Smart Traffic Light Automation System
 
 A smart traffic light automation system using YOLOv8 and ESP32.
 
